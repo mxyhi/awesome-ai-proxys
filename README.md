@@ -57,3 +57,5 @@ https://www.aiapipk.com
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=mxyhi/awesome-ai-proxys&type=Date)](https://star-history.com/#mxyhi/awesome-ai-proxys&Date)
+
+| [APITokens 算力中转站](https://v1.apitokens.market) | https://v1.apitokens.market/v1 | 兼容 Cursor/Cline/Cherry Studio/LobeChat，按量计费不过期，支持加密充值 | [实时监控](https://github.com/giorggios/apitokens-status) |
